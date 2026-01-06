@@ -9,6 +9,7 @@ import org.testng.annotations.Test;
 public class OccuranceOfCharacter extends BaseTestNg{
 	String str = "welcome to automation";
 	 int count =0;
+	 
 	@Test(priority=1)
 	public void main() {
 		char[] char_array =str.toCharArray();
@@ -16,6 +17,7 @@ public class OccuranceOfCharacter extends BaseTestNg{
 		for (char ch : char_array) {
 			if(charCounter.containsKey(ch)){
 				charCounter.put(ch, charCounter.get(ch)+1);
+				int add=0;
 			} 
 			else{
 				charCounter.put(ch, 1);

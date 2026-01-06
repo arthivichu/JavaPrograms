@@ -5,10 +5,12 @@ import org.testng.annotations.BeforeMethod;
 
 public class BaseTestNg {
 	
+	
 	long startTime;
 	long endTime;
 	int  letter, space, num, specialChar;
 	
+
 	@BeforeMethod
 	public void startTimer() {
 		letter = 0;
